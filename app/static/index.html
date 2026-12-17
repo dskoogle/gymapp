@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#14171c">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Training Hub">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="icon" href="/static/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/static/icon-192.png">
+  <link rel="stylesheet" href="/static/style.css">
+  <title>Training Hub</title>
+</head>
+<body>
+  <header class="topbar">
+    <button class="icon-btn" id="menuBtn" aria-label="Menu">&#9776;</button>
+    <h1 id="pageTitle">Training Hub</h1>
+    <a class="icon-btn start" href="#/log" aria-label="Start workout">+</a>
+  </header>
+  <nav class="drawer" id="drawer" hidden>
+    <a href="#/">Home</a>
+    <a href="#/log">Log a workout</a>
+    <a href="#/programs">Programs</a>
+    <a href="#/summary">Weekly summary</a>
+    <a href="#/history">History</a>
+    <a href="#/library">Exercise library</a>
+    <a href="#/checkin">AI check-in</a>
+    <a href="#/data">Excel &amp; imports</a>
+    <a href="#/settings">Settings</a>
+  </nav>
+  <main id="view"></main>
+  <div id="restBar" class="rest-bar" hidden></div>
+  <nav class="tabbar">
+    <a href="#/" data-tab="home"><span>&#8962;</span>Home</a>
+    <a href="#/lift" data-tab="lift"><span>&#9673;</span>Lift</a>
+    <a href="#/cardio" data-tab="cardio"><span>&#9829;</span>Cardio</a>
+    <a href="#/therapy" data-tab="therapy"><span>&#10010;</span>Therapy</a>
+    <a href="#/kpis" data-tab="kpis"><span>&#9650;</span>KPIs</a>
+  </nav>
+  <div id="modal" class="modal" hidden><div class="modal-card" id="modalCard"></div></div>
+  <div id="toast" class="toast" hidden></div>
+  <script src="/static/app.js"></script>
+</body>
+</html>
